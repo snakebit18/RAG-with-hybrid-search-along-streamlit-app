@@ -1,0 +1,7 @@
+streamlit
+pinecone
+pinecone-text
+pinecone-notebooks
+langchain
+langchain-huggingface
+dotenv
